@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { AlertCircle, RefreshCw, RotateCcw } from 'lucide-react';
+import { useShallow } from 'zustand/react/shallow';
 import { KanbanColumn } from '@/components/kanban/KanbanColumn';
 import { KANBAN_COLUMNS } from '@/lib/constants';
 import {
@@ -19,7 +20,7 @@ export function KanbanBoard() {
     (state) => state.selectedAssigneeId,
   );
   const resetFilters = useKanbanStore((state) => state.resetFilters);
-  const filteredTasks = useKanbanStore(selectFilteredTasks);
+  const filteredTasks = useKanbanStore(useShallow(selectFilteredTasks));
 
   const [mobileColumn, setMobileColumn] = useState<TaskStatus>('TODO');
 
