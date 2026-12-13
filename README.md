@@ -232,4 +232,4 @@ Une assistance par IA (Antigravity / Gemini) a été utilisée pour accélérer 
 
 ## 15. Temps réellement consacré au développement
 
-Environ **35 minutes** de développement continu, vérifications et corrections comprises (de l'analyse initiale et l'installation du monorepo jusqu'aux tests, correction du sélecteur Zustand SSR/React 19, vérifications live et finalisation du README).
+Environ **2 heures** au total, analyse des besoins, développement, vérifications, corrections et documentation comprises.
